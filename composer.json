@@ -1,0 +1,13 @@
+{
+    "name": "iutnc/deefy",
+    "description": "Deefy - service de diffusion de musique en ligne (mini-projet BUT Informatique S3)",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "iutnc\\deefy\\": "src/classes"
+        }
+    }
+}

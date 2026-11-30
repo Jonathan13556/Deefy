@@ -1,0 +1,3 @@
+# Les fichiers uploadés ne doivent jamais être exécutés
+php_flag engine off
+RemoveHandler .php .phtml .php3 .php4 .php5 .phps
