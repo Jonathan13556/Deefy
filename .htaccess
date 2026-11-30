@@ -1,0 +1,14 @@
+RewriteEngine On
+
+# RewriteBase indispensable sur webetu : à adapter à votre identifiant
+RewriteBase /www/e95917u@etu.univ-lorraine.fr/deefy
+
+# Interdit l'accès aux répertoires contenant du code ou des données
+RewriteRule ^db(/.*|)$ - [NC,F]
+RewriteRule ^src(/.*|)$ - [NC,F]
+RewriteRule ^config(/.*|)$ - [NC,F]
+RewriteRule ^vendor(/.*|)$ - [NC,F]
+RewriteRule ^test(/.*|)$ - [NC,F]
+
+# Interdit l'accès à tous les fichiers .ini
+RewriteRule \.ini$ - [NC,F]
