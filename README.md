@@ -1,4 +1,4 @@
-# Deefy — mini-projet BUT Informatique S3 (2026)
+# Projet Deefy
 
 Application web PHP de diffusion de musique en ligne (playlists, pistes, authentification).
 
